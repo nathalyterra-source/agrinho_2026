@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="agrinho, simulador ambiental, pegada ecológica, sustentabilidade">
+    <title>Simulador de Pegada Ambiental - Agrinho 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Simulador de Pegada Ambiental 🌍</h1>
+        <p>Descubra o impacto dos seus hábitos diários no planeta e aprenda a mudá-los!</p>
+    </header>
+
+    <main>
+        <section class="card-container">
+            <h2>Responda o Questionário</h2>
+            <p class="instrucao">Selecione as opções que melhor descrevem a sua rotina atual:</p>
+
+            <form id="form-simulador">
+                <fieldset class="grupo-pergunta">
+                    <legend>1. Como você costuma ir para a escola ou passear?</legend>
+                    <label class="opcao-resposta">
+                        <input type="radio" name="transporte" value="1" required> 🚶‍♂️ A pé, de bicicleta ou transporte público
+                    </label>
+                    <label class="opcao-resposta">
+                        <input type="radio" name="transporte" value="3"> 🚗 De carro particular (carona com a família)
+                    </label>
+                </fieldset>
+
+                <fieldset class="grupo-pergunta">
+                    <legend>2. Quanto tempo, em média, dura o seu banho?</legend>
+                    <label class="opcao-resposta">
+                        <input type="radio" name="banho" value="1" required> ⏱️ Até 5 minutos (Rápido e consciente)
+                    </label>
+                    <label class="opcao-resposta">
+                        <input type="radio" name="banho" value="3"> ⏳ Mais de 10 minutos (Demorado)
+                    </label>
+                </fieldset>
+
+                <fieldset class="grupo-pergunta">
+                    <legend>3. Na sua casa, vocês costumam separar o lixo reciclável?</legend>
+                    <label class="opcao-resposta">
+                        <input type="radio" name="lixo" value="1" required> ♻️ Sim, separamos todo o papel, plástico, vidro e metal
+                    </label>
+                    <label class="opcao-resposta">
+                        <input type="radio" name="lixo" value="3"> 🗑️ Não, misturamos todo o tipo de lixo
+                    </label>
+                </fieldset>
+
+                <button type="submit" id="btn-calcular">Calcular Minha Pegada</button>
+            </form>
+        </section>
+
+        <section id="secao-resultado" class="card-container hidden">
+            <h2>Seu Resultado</h2>
+            <div id="resultado-texto"></div>
+            
+            <div class="dicas-sustentaveis">
+                <h3>💡 Dicas para melhorar sua pegada:</h3>
+                <ul id="lista-dicas">
+                    </ul>
+            </div>
+            
+            <button id="btn-reiniciar">Refazer Teste</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Simulador Ambiental - Projeto Desenvolvido para o Concurso Agrinho</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
